@@ -32,7 +32,7 @@
 
 A hackathon team project using the NSL-KDD dataset to classify normal traffic and DoS, Probe, R2L, and U2R attacks, extended from a public Kaggle baseline. It compares four models, selects XGBoost by cross-validation, and documents the hard classes (R2L and U2R). Includes SHAP explanations, a FastAPI service, and a React dashboard.
 
-`Python` `scikit-learn` `XGBoost` `SHAP` `FastAPI` `React`
+`Python` `scikit-learn`  `FastAPI` `React`
 
 **[View repository →](https://github.com/DoddiNavadeepReddy/Hackthon_NERD1)**
 
