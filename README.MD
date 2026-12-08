@@ -47,7 +47,7 @@ Engineering coursework, programming exercises, and portfolio activities in one r
 ## Skills
 
 **Languages** &nbsp; Python · Java · C
-**Used in projects** &nbsp; scikit-learn · XGBoost · FastAPI · React · pandas · Seaborn
+**Used in projects** &nbsp; scikit-learn · FastAPI · React · pandas · Seaborn
 **Tools** &nbsp; Git · GitHub
 
 ## Interests
